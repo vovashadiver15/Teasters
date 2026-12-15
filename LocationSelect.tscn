@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dp3yrxh0ehtsa"]
+
+[ext_resource type="Script" uid="uid://bmsw7eoxeyisw" path="res://location_select.gd" id="1_ls"]
+
+[node name="GUI" type="Control" unique_id=330000001]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ls")
+
+[node name="Background" type="ColorRect" parent="." unique_id=330000002]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15, 0.13, 0.22, 1)
+
+[node name="Header" type="VBoxContainer" parent="." unique_id=330000003]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 170.0
+grow_horizontal = 2
+
+[node name="CharLabel" type="Label" parent="Header" unique_id=330000004]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+
+[node name="InfoLabel" type="Label" parent="Header" unique_id=330000005]
+layout_mode = 2
+text = "Select a location."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="BackButton" type="Button" parent="Header" unique_id=330000006]
+layout_mode = 2
+text = "BACK"
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=330000007]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 170.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 40
+
+[node name="LocationGrid" type="GridContainer" parent="MarginContainer" unique_id=330000008]
+layout_mode = 2
+theme_override_constants/h_separation = 30
+theme_override_constants/v_separation = 30
+columns = 3

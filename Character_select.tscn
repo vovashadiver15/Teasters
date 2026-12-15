@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://f06fs8ffjjg7"]
+
+[ext_resource type="Texture2D" uid="uid://b6uopc1ecsmg7" path="res://get_preview_url.jpeg" id="1_7p8hj"]
+[ext_resource type="Texture2D" uid="uid://cdr7jobcdogfj" path="res://Скриншот-20261212-213034.jpg" id="2_ped5a"]
+
+[sub_resource type="GDScript" id="GDScript_ped5a"]
+script/source = "extends Control
+
+func _unhandled_input(event: InputEvent):
+	if event.is_action_pressed(\"open_menu\"):
+		get_tree().change_scene_to_file(\"res://Mode select.tscn\")
+"
+
+[node name="GUI" type="Control" unique_id=320000001]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_ped5a")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=588639984]
+layout_mode = 0
+offset_right = 1150.0
+offset_bottom = 650.0
+texture = ExtResource("1_7p8hj")
+expand_mode = 1
+
+[node name="GridContainer" type="GridContainer" parent="TextureRect" unique_id=144817372]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 430.0
+offset_right = 1097.0
+offset_bottom = 649.0
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=157589810]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.035
+anchor_bottom = 0.062000003
+offset_left = 3.0
+offset_top = 438.0
+offset_right = 56.68
+offset_bottom = 503.824
+texture_normal = ExtResource("2_ped5a")
+
+[node name="Button" type="Button" parent="." unique_id=1301210945]
+layout_mode = 0
+offset_left = 408.0
+offset_top = 383.0
+offset_right = 727.0
+offset_bottom = 439.0
+text = "START"

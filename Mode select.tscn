@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://cg8liknmgx48w"]
+
+[ext_resource type="Texture2D" uid="uid://cakc3fykdf5ju" path="res://image.jpeg" id="1_57wd4"]
+[ext_resource type="Script" uid="uid://ccebrlxa61ngd" path="res://back_at_menu.gd" id="2_gn67u"]
+[ext_resource type="Script" uid="uid://cpj8samyqdkgd" path="res://towermode.gd" id="2_h6u1u"]
+[ext_resource type="Script" uid="uid://bu3f83jkotd8d" path="res://shop.gd" id="2_jupo2"]
+[ext_resource type="Script" uid="uid://derfw6b3oetpk" path="res://go_character_select.gd" id="3_char"]
+
+[sub_resource type="StyleBoxFlat" id="SB_btn"]
+bg_color = Color(0.06, 0.07, 0.13, 0.78)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.35, 0.62, 1, 0.75)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="GUI" type="Control" unique_id=62087636]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="background" type="TextureRect" parent="." unique_id=529462753]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_57wd4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Title" type="Label" parent="." unique_id=702949665]
+layout_mode = 0
+offset_top = 28.0
+offset_right = 1152.0
+offset_bottom = 74.0
+theme_override_colors/font_color = Color(0.92, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 34
+text = "MODE"
+horizontal_alignment = 1
+
+[node name="TOWERMODE" type="Button" parent="." unique_id=1582187133]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 168.0
+offset_right = 414.0
+offset_bottom = 266.0
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("SB_btn")
+text = "THE STEPS"
+script = ExtResource("2_h6u1u")
+
+[node name="SHOP" type="Button" parent="." unique_id=1554930204]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 296.0
+offset_right = 414.0
+offset_bottom = 394.0
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("SB_btn")
+text = "SHOP"
+script = ExtResource("2_jupo2")
+
+[node name="BACK AT MENU" type="Button" parent="." unique_id=276871903]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 424.0
+offset_right = 414.0
+offset_bottom = 522.0
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("SB_btn")
+text = "BACK"
+script = ExtResource("2_gn67u")
+
+[node name="PLAYER VS PLAYER MODE" type="Button" parent="." unique_id=1768592045]
+layout_mode = 0
+offset_left = 738.0
+offset_top = 168.0
+offset_right = 1078.0
+offset_bottom = 266.0
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("SB_btn")
+text = "1 VS 1"
+
+[node name="STORYMODE" type="Button" parent="." unique_id=299501333]
+layout_mode = 0
+offset_left = 738.0
+offset_top = 296.0
+offset_right = 1078.0
+offset_bottom = 394.0
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("SB_btn")
+text = "STORY"
+
+[node name="SELECT CHARACTER" type="Button" parent="." unique_id=1332190005]
+layout_mode = 0
+offset_left = 738.0
+offset_top = 424.0
+offset_right = 1078.0
+offset_bottom = 522.0
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("SB_btn")
+text = "SELECT CHARACTER"
+script = ExtResource("3_char")

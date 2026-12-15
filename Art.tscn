@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bdjmnvsso4qmn"]
+
+[ext_resource type="Texture2D" uid="uid://ctyv5vob7yofv" path="res://5493b44f3f811f1aa472abf93b3c2ab_1.jpeg" id="1_ed5u8"]
+[ext_resource type="Script" uid="uid://dg0g5vrgile6r" path="res://back.gd" id="1_em6m5"]
+[ext_resource type="Script" uid="uid://5bikd5184ten" path="res://music.gd" id="2_em6m5"]
+
+[node name="GUI" type="Control" unique_id=672356057]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BIO Sekai" type="TextureRect" parent="." unique_id=238516572]
+layout_mode = 0
+offset_left = 1283.0
+offset_top = 571.0
+offset_right = 2498.0
+offset_bottom = 1739.0
+
+[node name="TextureRect" type="TextureRect" parent="BIO Sekai" unique_id=1165865933]
+layout_mode = 0
+offset_left = -1280.0
+offset_top = -574.0
+offset_right = -132.0
+offset_bottom = 77.0
+texture = ExtResource("1_ed5u8")
+expand_mode = 1
+
+[node name="BACK" type="Button" parent="." unique_id=1959342350]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 536.0
+offset_right = 327.0
+offset_bottom = 600.0
+text = "BACK"
+script = ExtResource("1_em6m5")
+
+[node name="MUSIC" type="Button" parent="." unique_id=1375097380]
+layout_mode = 0
+offset_left = 129.0
+offset_top = 162.0
+offset_right = 955.0
+offset_bottom = 288.0
+text = "Main theme"
+script = ExtResource("2_em6m5")

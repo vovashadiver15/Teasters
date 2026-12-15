@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dluetpyjg30p0"]
+
+[ext_resource type="Script" uid="uid://bv8i4s48o6pno" path="res://butthgfon.gd" id="1_7tf0j"]
+
+[node name="GUI" type="Control" unique_id=1490420162]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=1243316376]
+layout_mode = 0
+offset_left = 11.0
+offset_top = -2.0
+offset_right = 913.0
+offset_bottom = 367.0
+text = "
+
+
+
+
+ARTUR4HICK"
+
+[node name="Label2" type="Label" parent="." unique_id=770768371]
+layout_mode = 0
+offset_left = 185.0
+offset_top = 127.0
+offset_right = 954.0
+offset_bottom = 354.0
+text = "Adamus777"
+
+[node name="Label" type="Label" parent="Label2" unique_id=675631681]
+layout_mode = 0
+offset_left = 118.0
+offset_top = -6.0
+offset_right = 367.0
+offset_bottom = 60.0
+text = "ATOMIKKK3Y"
+
+[node name="Button" type="Button" parent="." unique_id=37801144]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.007
+anchor_bottom = 0.036000002
+offset_left = 441.0
+offset_top = 555.0
+offset_right = 635.936
+offset_bottom = 617.672
+text = "BACK"
+script = ExtResource("1_7tf0j")

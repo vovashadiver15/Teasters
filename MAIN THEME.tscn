@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cyjevj7go1ndj"]
+
+[node name="Node" type="Node" unique_id=914212410]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1869717453]
+autoplay = true

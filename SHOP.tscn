@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://cos47xnfuoefn"]
+
+[ext_resource type="Texture2D" uid="uid://cakc3fykdf5ju" path="res://image.jpeg" id="1_l0hdu"]
+[ext_resource type="Script" uid="uid://bpbojh4a4qhc7" path="res://butGton.gd" id="2_a8x2q"]
+[ext_resource type="Script" uid="uid://dbhhg685wxf5b" path="res://baFck.gd" id="2_yo0lg"]
+
+[node name="GUI" type="Control" unique_id=2091586075]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=525934010]
+layout_mode = 0
+offset_left = -338.0
+offset_top = -31.0
+offset_right = 1710.0
+offset_bottom = 1986.0
+texture = ExtResource("1_l0hdu")
+
+[node name="THANK YOU" type="Button" parent="TextureRect" unique_id=1069115791]
+layout_mode = 0
+offset_left = 338.0
+offset_top = 32.0
+offset_right = 660.0
+offset_bottom = 113.0
+text = "THANK YOU! (click)"
+script = ExtResource("2_a8x2q")
+
+[node name="back" type="Button" parent="TextureRect" unique_id=831084382]
+layout_mode = 0
+offset_left = 338.0
+offset_top = 602.0
+offset_right = 706.0
+offset_bottom = 676.0
+text = "BACK"
+script = ExtResource("2_yo0lg")

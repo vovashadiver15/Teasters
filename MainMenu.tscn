@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://cyxe3kuwqjlls"]
+
+[ext_resource type="Texture2D" uid="uid://cakc3fykdf5ju" path="res://image.jpeg" id="1_i26rj"]
+[ext_resource type="Script" uid="uid://cfiru4omxl3ui" path="res://start.gd" id="2_eiy7p"]
+[ext_resource type="Script" uid="uid://cxm7e82qqmnrd" path="res://exit.gd" id="3_h7a2f"]
+[ext_resource type="Script" uid="uid://c2p2nio25ktvu" path="res://secret.gd" id="4_qoqlk"]
+[ext_resource type="Script" uid="uid://b1dx03cbls7ki" path="res://go_secret_codes.gd" id="5_secr"]
+
+[node name="GUI" type="Control" unique_id=1386088730]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="background" type="TextureRect" parent="." unique_id=1898398135]
+layout_mode = 0
+offset_left = -449.0
+offset_top = -255.0
+offset_right = 1599.0
+offset_bottom = 897.0
+texture = ExtResource("1_i26rj")
+
+[node name="START" type="Button" parent="background" unique_id=825470657]
+layout_mode = 0
+offset_left = 453.0
+offset_top = 370.0
+offset_right = 818.0
+offset_bottom = 464.0
+text = "START
+"
+script = ExtResource("2_eiy7p")
+
+[node name="EXIT" type="Button" parent="background" unique_id=1866051208]
+layout_mode = 0
+offset_left = 810.0
+offset_top = 803.0
+offset_right = 1175.0
+offset_bottom = 897.0
+text = "EXIT
+"
+script = ExtResource("3_h7a2f")
+
+[node name="SECRET" type="Button" parent="background" unique_id=511829401]
+layout_mode = 0
+offset_left = 819.0
+offset_top = 353.0
+offset_right = 1233.0
+offset_bottom = 782.0
+flat = true
+script = ExtResource("4_qoqlk")
+
+[node name="SECRET_CODES" type="Button" parent="background" unique_id=511829402]
+layout_mode = 0
+offset_left = 460.0
+offset_top = 505.0
+offset_right = 830.0
+offset_bottom = 599.0
+text = "SECRET CODES"
+script = ExtResource("5_secr")
